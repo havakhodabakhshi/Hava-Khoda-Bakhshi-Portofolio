@@ -127,7 +127,7 @@
                     Dedicated and compassionate Registered Nurse with more than 15 years of experience in healthcare, nursing, and training across Afghanistan and Iran. Skilled in first aid, emergency care, maternal and child health, infection control, and nutrition programs. Proven ability to lead teams, train staff, and provide quality care under pressure. Strong communicator and problem-solver committed to improving community health and humanitarian outcomes.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                    <a href="https://drive.google.com/file/d/1SkbkH09DiIV7PRZdwoplCyBaJNb-MDDc/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-block bg-white text-medical-teal px-8 py-3 rounded-lg font-semibold hover:bg-opacity-90 transition duration-300">
+                    <a href="https://drive.google.com/file/d/1SkbkH09DiIV7PRZdwoplCyBaJNb-MDDc/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-block bg-white text-medical-teal px-8 py-3 rounded-lg font-semibold hover:bg-opacity-90 transition duration-300" onclick="window.open(this.href, '_blank'); return false;">
                         <i class="fas fa-download mr-2"></i>Download CV
                     </a>
                     <a href="#contact" class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-medical-teal transition duration-300">
@@ -251,11 +251,11 @@
                     </div>
 
                     <!-- Public Health Surveyor -->
-                    <div class="relative flex flex-col md:flex-row items-start md:items-center">
+                    <div class="relative flex flex-col md:flex-row-reverse items-start md:items-center">
                         <div class="absolute left-0 md:left-1/2 transform md:-translate-x-1/2 w-8 h-8 bg-medical-aqua rounded-full flex items-center justify-center">
                             <i class="fas fa-chart-line text-white text-sm"></i>
                         </div>
-                        <div class="ml-12 md:ml-0 md:w-1/2 md:pr-8 card-hover bg-medical-bg p-6 rounded-lg">
+                        <div class="ml-12 md:ml-0 md:w-1/2 md:pl-8 card-hover bg-medical-bg p-6 rounded-lg">
                             <h3 class="text-xl font-bold text-medical-teal mb-2">Public Health Surveyor</h3>
                             <p class="text-medical-aqua font-semibold mb-3">BBC Survey (Ministry of Public Health) | Sep 2009</p>
                             <p class="text-gray-600 mb-3">Conducted comprehensive public health surveys focusing on community hygiene practices and child nutrition status for the Ministry of Public Health data collection initiative.</p>
@@ -268,11 +268,11 @@
                     </div>
 
                     <!-- Surgical Nurse -->
-                    <div class="relative flex flex-col md:flex-row-reverse items-start md:items-center">
+                    <div class="relative flex flex-col md:flex-row items-start md:items-center">
                         <div class="absolute left-0 md:left-1/2 transform md:-translate-x-1/2 w-8 h-8 bg-medical-aqua rounded-full flex items-center justify-center">
                             <i class="fas fa-procedures text-white text-sm"></i>
                         </div>
-                        <div class="ml-12 md:ml-0 md:w-1/2 md:pl-8 card-hover bg-medical-bg p-6 rounded-lg">
+                        <div class="ml-12 md:ml-0 md:w-1/2 md:pr-8 card-hover bg-medical-bg p-6 rounded-lg">
                             <h3 class="text-xl font-bold text-medical-teal mb-2">Surgical Nurse</h3>
                             <p class="text-medical-aqua font-semibold mb-3">Tabiban Private Clinic | May 2005 – Jun 2007</p>
                             <p class="text-gray-600 mb-3">Provided specialized surgical nursing care in operating room environments. Assisted surgeons during complex procedures and ensured optimal patient outcomes through careful monitoring and post-operative care.</p>
@@ -286,11 +286,11 @@
                     </div>
 
                     <!-- Nurse & Receptionist -->
-                    <div class="relative flex flex-col md:flex-row items-start md:items-center">
+                    <div class="relative flex flex-col md:flex-row-reverse items-start md:items-center">
                         <div class="absolute left-0 md:left-1/2 transform md:-translate-x-1/2 w-8 h-8 bg-medical-aqua rounded-full flex items-center justify-center">
                             <i class="fas fa-user-md text-white text-sm"></i>
                         </div>
-                        <div class="ml-12 md:ml-0 md:w-1/2 md:pr-8 card-hover bg-medical-bg p-6 rounded-lg">
+                        <div class="ml-12 md:ml-0 md:w-1/2 md:pl-8 card-hover bg-medical-bg p-6 rounded-lg">
                             <h3 class="text-xl font-bold text-medical-teal mb-2">Nurse & Receptionist</h3>
                             <p class="text-medical-aqua font-semibold mb-3">Médecins du Monde (MDM) | Aug 2004 – Dec 2004</p>
                             <p class="text-gray-600 mb-3">Served dual role providing direct patient care and administrative support for international humanitarian organization. Managed patient registration and provided essential nursing services.</p>
@@ -543,5 +543,5 @@
 
 
     </script>
-<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9900218b835d2927',t:'MTc2MDcwNzYyMS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'99002e4871242927',t:'MTc2MDcwODE0My4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
